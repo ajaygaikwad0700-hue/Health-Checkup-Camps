@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>महा कॉलेज - आरोग्य तपासणी शिबिर | Health Checkup Camp</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-heartbeat"></i> महा कॉलेज</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">मुख्यपृष्ठ</a></li>
+                    <li><a href="#about">शिबिराबद्दल</a></li>
+                    <li><a href="#register">नोंदणी</a></li>
+                    <li><a href="#contact">संपर्क</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>आरोग्य तपासणी शिबिर २०२४</h1>
+            <p>महा कॉलेजच्या सर्व विद्यार्थ्यांसाठी विनामूल्य आरोग्य तपासणी</p>
+            <div class="hero-buttons">
+                <a href="#register" class="btn-primary">आता नोंदणी करा</a>
+                <a href="#about" class="btn-secondary">अधिक जाणून घ्या</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">शिबिराबद्दल</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>शिबिराची माहिती</h3>
+                    <ul>
+                        <li><strong>तारीख:</strong> १५ डिसेंबर २०२४</li>
+                        <li><strong>वेळ:</strong> सकाळी ९:०० ते दुपारी ४:००</li>
+                        <li><strong>ठिकाण:</strong> महा कॉलेज ग्राउंड</li>
+                        <li><strong>तपासण्या:</strong> रक्तदाब, साखर, BMI, डोळ्यांची तपासणी, दातांची तपासणी</li>
+                    </ul>
+                </div>
+                <div class="about-services">
+                    <h3>उपलब्ध सेवा</h3>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <i class="fas fa-stethoscope"></i>
+                            <h4>सामान्य तपासणी</h4>
+                        </div>
+                        <div class="service-card">
+                            <i class="fas fa-vials"></i>
+                            <h4>रक्त तपासणी</h4>
+                        </div>
+                        <div class="service-card">
+                            <i class="fas fa-weight"></i>
+                            <h4>BMI तपासणी</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register" class="register">
+        <div class="container">
+            <h2 class="section-title">नोंदणी फॉर्म</h2>
+            <form id="registrationForm" class="register-form">
+                <div class="form-group">
+                    <label for="name">पूर्ण नाव *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="rollNo">रोल नंबर *</label>
+                        <input type="text" id="rollNo" name="rollNo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="class">श्रेणी *</label>
+                        <select id="class" name="class" required>
+                            <option value="">निवडा</option>
+                            <option value="FY">FY</option>
+                            <option value="SY">SY</option>
+                            <option value="TY">TY</option>
+                            <option value="PG">PG</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="mobile">मोबाईल नंबर *</label>
+                        <input type="tel" id="mobile" name="mobile" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">ईमेल (पर्यायी)</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">जन्मतारीख *</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" id="terms" name="terms" required>
+                        मी वरील माहिती खरी असल्याची हमी देतो आणि शिबिर नियम मान्य करतो
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-primary full-width">
+                    <i class="fas fa-check"></i> नोंदणी निश्चित करा
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">संपर्क माहिती</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>पत्ता</h4>
+                            <p>महा कॉलेज, पुणे</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>फोन</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>ईमेल</h4>
+                            <p>healthcamp@mahacollege.edu.in</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 महा कॉलेज आरोग्य शिबिर. सर्व हक्क राखीव.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
